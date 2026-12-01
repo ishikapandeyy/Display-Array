@@ -1,0 +1,33 @@
+
+# Dependencies
+node_modules/
+
+# Cache folders
+.cache/
+.copilot/
+.aws/sso/cache/
+
+# Logs
+*.log
+logs/
+
+# Environment and secret files
+.env
+.env.*
+!.env.example
+
+# IDE files
+.vscode/
+.idea/
+
+# Build files
+dist/
+build/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
